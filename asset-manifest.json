@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/smokeless/static/css/main.6bf92223.css",
+    "main.js": "/smokeless/static/js/main.13051393.js",
+    "index.html": "/smokeless/index.html",
+    "main.6bf92223.css.map": "/smokeless/static/css/main.6bf92223.css.map",
+    "main.13051393.js.map": "/smokeless/static/js/main.13051393.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.6bf92223.css",
+    "static/js/main.13051393.js"
+  ]
+}
