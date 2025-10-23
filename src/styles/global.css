@@ -1,0 +1,222 @@
+:root {
+  --primary-green: #2e7d32;
+  --soft-green: #e8f5e9;
+  --accent-green: #4caf50;
+  --text-dark: #333;
+  --text-light: #555;
+  --panel-bg: #ffffff;
+  --button-bg: #2e7d32;
+  --button-hover: #4caf50;
+}
+
+/* Reset */
+body, html {
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', sans-serif;
+  background: var(--soft-green);
+  color: var(--text-dark);
+}
+
+/* App Root */
+.app-root {
+  display: flex;
+  min-height: 100vh;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 200px;
+  background: #4caf50; /* or your green */
+  color: white;
+  padding: 20px;
+  border-radius: 16px;
+  box-shadow: -2px 0 12px rgba(0,0,0,0.2); /* note the minus sign for right side */
+  position: fixed;
+  top: 16px;
+  right: 16px; /* moved from left to right */
+  height: calc(100vh - 32px);
+  transition: 0.3s;
+}
+
+
+.sidebar h2 {
+  margin-bottom: 20px;
+  text-align: center;
+  font-size: 1.6rem;
+}
+
+.side-btn {
+  display: block;
+  width: 100%;
+  margin: 10px 0;
+  padding: 12px;
+  border-radius: 12px;
+  border: none;
+  font-weight: 600;
+  cursor: pointer;
+  background: var(--accent-green);
+  color: white;
+  transition: 0.3s;
+}
+
+.side-btn:hover {
+  background: var(--button-hover);
+}
+
+.side-btn.danger {
+  background: #b71c1c;
+}
+
+/* Hamburger */
+.hamburger {
+  font-size: 2rem;
+  position: fixed;
+  top: 16px;
+  left: 16px;
+  z-index: 1000;
+  color: #fff;
+  background: var(--button-bg);
+  border: none;
+  border-radius: 12px;
+  padding: 10px 16px;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.hamburger:hover {
+  background: var(--button-hover);
+}
+
+/* Main content panel */
+.main-card {
+  flex: 1;
+  padding: 20px;
+  margin-left: 220px;
+  transition: margin-left 0.3s;
+  background: var(--soft-green);
+}
+
+/* Panels / Cards */
+.panel {
+  background: var(--panel-bg);
+  border-radius: 16px;
+  padding: 20px;
+  margin-bottom: 20px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+/* Dashboard Stats */
+.stat-card {
+  background: var(--panel-bg);
+  color: var(--primary-green);
+  border-radius: 12px;
+  padding: 16px;
+  text-align: center;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+  margin-bottom: 12px;
+}
+
+.stat-number {
+  font-size: 28px;
+  font-weight: 600;
+}
+
+.stat-label {
+  font-size: 14px;
+  color: var(--text-light);
+  margin-top: 6px;
+}
+
+/* Buttons */
+.primary-btn {
+  background: var(--button-bg);
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 30px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.primary-btn:hover {
+  background: var(--button-hover);
+}
+
+/* Money Box */
+.money-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 12px;
+  border-radius: 12px;
+  background: #f1f8f1;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+  margin-top: 12px;
+}
+
+.money-amount {
+  font-size: 28px;
+  font-weight: 600;
+  color: var(--primary-green);
+}
+
+.money-sub {
+  font-size: 14px;
+  color: var(--text-light);
+}
+
+/* Lifestyle tips / Quotes */
+.quote-box, .lifestyle-box {
+  padding: 16px;
+  background: var(--panel-bg);
+  color: var(--primary-green);
+  border-radius: 12px;
+  font-style: italic;
+  text-align: center;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+  margin: 12px 0;
+}
+
+/* Money Saved Panel */
+.money-saved-panel {
+  position: fixed;
+  top: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 2000;
+  width: 90%;
+  max-width: 400px;
+  background: var(--panel-bg);
+  border-radius: 16px;
+  padding: 16px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+  text-align: center;
+  animation: slideDown 0.4s ease-out;
+}
+
+.money-saved-panel h2 {
+  color: var(--primary-green);
+  margin-bottom: 10px;
+}
+
+.money-saved-panel button {
+  position: absolute;
+  top: 10px;
+  right: 12px;
+  background: var(--primary-green);
+  border: none;
+  border-radius: 50%;
+  width: 28px;
+  height: 28px;
+  color: #fff;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* SlideDown animation */
+@keyframes slideDown {
+  from { transform: translateY(-100px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
